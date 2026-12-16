@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0347-top-k-frequent-elements) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0410-split-array-largest-sum](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0410-split-array-largest-sum) |
 | [0485-max-consecutive-ones](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0496-next-greater-element-i) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0268-missing-number) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0410-split-array-largest-sum](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0410-split-array-largest-sum) |
 | [0704-binary-search](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0713-subarray-product-less-than-k) |
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0347-top-k-frequent-elements) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0451-sort-characters-by-frequency](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0451-sort-characters-by-frequency) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/1552-magnetic-force-between-two-balls) |
 ## Greedy
@@ -197,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0347-top-k-frequent-elements) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0451-sort-characters-by-frequency](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0451-sort-characters-by-frequency) |
 ## Monotonic Queue
 |  |
@@ -215,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0240-search-a-2d-matrix-ii) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1314-matrix-block-sum](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/1314-matrix-block-sum) |
 ## Math
 |  |
