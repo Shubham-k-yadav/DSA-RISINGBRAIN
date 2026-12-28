@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0410-split-array-largest-sum) |
 | [0647-palindromic-substrings](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0647-palindromic-substrings) |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0268-missing-number) |
@@ -306,4 +308,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0901-online-stock-span) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
