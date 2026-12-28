@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0410-split-array-largest-sum) |
 | [0647-palindromic-substrings](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0647-palindromic-substrings) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0918-maximum-sum-circular-subarray) |
+| [1137-n-th-tribonacci-number](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/1137-n-th-tribonacci-number) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 ## Stack
 |  |
@@ -234,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0268-missing-number) |
 | [0523-continuous-subarray-sum](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0523-continuous-subarray-sum) |
+| [1137-n-th-tribonacci-number](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/1137-n-th-tribonacci-number) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -312,4 +314,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/0070-climbing-stairs) |
+| [1137-n-th-tribonacci-number](https://github.com/Shubham-k-yadav/DSA-RISINGBRAIN/tree/master/1137-n-th-tribonacci-number) |
 <!---LeetCode Topics End-->
